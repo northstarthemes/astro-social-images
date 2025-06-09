@@ -30,15 +30,15 @@
 	"dependencies": {
 		"@resvg/resvg-js": "^2.6.2",
 		"rehype-parse": "^9.0.1",
-		"satori": "^0.12.1",
-		"sharp": "^0.33.5",
+		"satori": "^0.15.2",
+		"sharp": "^0.34.2",
 		"unified": "^11.0.5",
 		"unist-util-visit": "^5.0.0"
 	},
 	"devDependencies": {
-		"@types/node": "^22.15.29",
-		"astro": "^5.8.0",
-		"tsdown": "^0.12.4",
+		"@types/node": "^22.15.30",
+		"astro": "^5.9.1",
+		"tsdown": "^0.12.7",
 		"typescript": "^5.8.3"
 	},
 	"publishConfig": {
