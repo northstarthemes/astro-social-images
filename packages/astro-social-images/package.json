@@ -30,16 +30,16 @@
 	"dependencies": {
 		"@resvg/resvg-js": "^2.6.2",
 		"rehype-parse": "^9.0.1",
-		"satori": "^0.12.1",
-		"sharp": "^0.33.5",
+		"satori": "^0.19.1",
+		"sharp": "^0.34.5",
 		"unified": "^11.0.5",
-		"unist-util-visit": "^5.0.0"
+		"unist-util-visit": "^5.1.0"
 	},
 	"devDependencies": {
-		"@types/node": "^22.15.29",
-		"astro": "^5.8.0",
-		"tsdown": "^0.12.4",
-		"typescript": "^5.8.3"
+		"@types/node": "^25.0.10",
+		"astro": "^5.16.15",
+		"tsdown": "^0.20.1",
+		"typescript": "^5.9.3"
 	},
 	"publishConfig": {
 		"exports": {
